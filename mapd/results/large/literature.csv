@@ -1,0 +1,6 @@
+token_id;token_name;frequence;nof_agentes;makespan;service_time;runtime
+TP_Lit;TP_Lit;50;100;0;463.25;90.83
+TP_Lit;TP_Lit;50;200;0;330.19;538.22
+TP_Lit;TP_Lit;50;300;0;301.97;1854.44
+TP_Lit;TP_Lit;50;400;0;289.08;3881.11
+TP_Lit;TP_Lit;50;500;0;284.24;6121.60

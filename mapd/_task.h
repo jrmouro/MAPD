@@ -1,0 +1,92 @@
+/* 
+ * File:   _task.h
+ * Author: ronaldo
+ *
+ * Created on 26 de julho de 2023, 06:58
+ */
+
+#ifndef _TASK_H
+#define _TASK_H
+
+#include <iostream>
+#include "Identifiable.h"
+#include "_site.h"
+
+class _task : public Identifiable<int>{
+    
+public:
+        
+    _task(int id = 0, int concernTaskId = 0) : _id(id), _concernTaskId(concernTaskId), pickup(), delivery() {}
+            
+    _task(int id, int concernTaskId, _site pickup, _site delivery) :
+    _id(id), _concernTaskId(concernTaskId), pickup(pickup), delivery(delivery) {}
+
+    _task(const _task& other) :
+            _id(other._id),
+            _concernTaskId(other._concernTaskId),
+            pickup(other.pickup), 
+            delivery(other.delivery) { }
+        
+    _task& operator=(const _task& right) {
+        if (this == &right)
+            return *this;
+        this->pickup = right.pickup;
+        this->delivery = right.delivery;
+        this->_id = right._id;
+        this->_concernTaskId = right._concernTaskId;
+        return *this;
+    }
+
+
+    virtual ~_task(){}
+    
+    virtual int id() const{
+        return this->_id;
+    }
+    
+    int concernTaskId() const {
+        return _concernTaskId;
+    }
+    
+    void setId(int _id) {
+        this->_id = _id;
+    }
+    
+    void setConcernTaskId(int concernTaskId) {
+        this->_concernTaskId = concernTaskId;
+    }
+    
+    const _site& getDelivery() const {
+        return delivery;
+    }
+
+    const _site& getPickup() const {
+        return pickup;
+    }
+    
+    void setDelivery(_site delivery) {
+        this->delivery = delivery;
+    }
+
+    void setPickup(_site pickup) {
+        this->pickup = pickup;
+    }
+    
+    friend std::ostream& operator<<(std::ostream& os, const _task& obj) {
+        os << obj._id<< " (" <<  obj._concernTaskId << ") " << "["<< obj.pickup << " -> " << obj.delivery << "]";
+        return os;
+    }
+    
+    bool isInnocuous()const{
+        return pickup.match(delivery);
+    }
+    
+private:
+    
+    int _id, _concernTaskId;
+    _site pickup, delivery;
+
+};
+
+#endif /* _TASK_H */
+
