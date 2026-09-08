@@ -41,7 +41,7 @@ void _closerCooperatorAgentIndexerAlgorithm::solve(
 
     token.listConstAgents([&token, pickup, delivery, manhattanAlgorithm, &vpair_agentid_epdist, this](const _agent& agent) {
 
-        if(agent.isFree() && !agent.isCharging() && !agent.isAtEnergyCriticalLevel()) {
+        if(agent.isFree() /*[energia neutralizada: removido && !isCharging && !isAtEnergyCriticalLevel]*/) {
         
             const unsigned pickup_delivery_site_dist = manhattanAlgorithm.solve_distance(delivery, pickup);
             const unsigned agent_delivery_site_dist = manhattanAlgorithm.solve_distance(delivery, agent.currentSite());

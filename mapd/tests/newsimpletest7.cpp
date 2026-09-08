@@ -13,7 +13,7 @@
 #include <stdlib.h>
 #include <iostream>
 #include "../_endpointsPathAlgorithm.h"
-#include "../InstanceMap.h"
+#include "InstanceMap.h"
 
 /*
  * Simple C++ Test Suite

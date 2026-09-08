@@ -90,7 +90,7 @@ public:
 
                 for (auto const& tokenId : tokenIds) {
 
-                    if (tokenId == "TP") {
+                    if (tokenId == "NP") {
 
                         for (auto agent_energy_system : agent_energy_systems) {
 
@@ -98,7 +98,7 @@ public:
 
                         }
 
-                    } else if (tokenId == "BTT") {
+                    } else if (tokenId == "SDT") {
                                                 
                         for (auto threshold : thresholds) {
 

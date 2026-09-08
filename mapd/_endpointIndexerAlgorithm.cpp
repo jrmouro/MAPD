@@ -1,6 +1,5 @@
 #include "_endpointIndexerAlgorithm.h"
 #include "_token.h"
-#include "_ga_token.h"
 
 void _endpointIndexerAlgorithm::solve(
         const _token& token,

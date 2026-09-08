@@ -40,13 +40,13 @@ public:
             
     virtual std::string id() const {
         
-        return "TP";
+        return "NP";
         
     }
     
     virtual std::string name() const {
         
-        return "TP";
+        return "NP";
         
     }
     

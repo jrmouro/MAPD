@@ -76,7 +76,7 @@ bool _selectTaskToAgentAlgorithm::solve(
 
             if (flag) {
 
-                flag = agent.isAbleToFulfillTaskPath(token.getMap(), selectedTask, taskPath);
+                //[energia neutralizada] flag = agent.isAbleToFulfillTaskPath(token.getMap(), selectedTask, taskPath);
 
                 if (flag) {
                     

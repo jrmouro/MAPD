@@ -112,7 +112,7 @@ bool _selectTaskToAgentThresholdAlgorithm::solve(
 
                     if (flag) {
 
-                        flag = agent.isAbleToFulfillTaskPath(token.getMap(), selectedTask, taskPath);
+                        //[energia neutralizada] flag = agent.isAbleToFulfillTaskPath(token.getMap(), selectedTask, taskPath);
 
                         if (flag) {
                             
@@ -159,7 +159,7 @@ bool _selectTaskToAgentThresholdAlgorithm::solve(
     
     if(aux){
         
-        aux = agent.isAbleToFulfillTaskPath(token.getMap(), auxTask, auxPath);
+        //[energia neutralizada] aux = agent.isAbleToFulfillTaskPath(token.getMap(), auxTask, auxPath);
 
         if (aux) {
             

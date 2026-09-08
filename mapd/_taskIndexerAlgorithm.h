@@ -25,16 +25,10 @@ public:
         const _site& endPointReference, 
         std::vector<_task>& taskIndex) const = 0;
     
-    virtual void ga_solve(
-        const _ga_token& token,
-        const _task& task, 
-        const _site& endPointReference, 
-        std::vector<_task>& taskIndex) const = 0;
-    
     void solve(
         const _token& token,
-        const _task& task, 
-        const _agent& agent, 
+        const _task& task,
+        const _agent& agent,
         std::vector<_task>& taskIndex) const;
     
 };

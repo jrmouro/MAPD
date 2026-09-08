@@ -90,13 +90,14 @@ void _agent_dead::onAfterStepping(_token& token,  _agent& agent) const {
 void _agent_dead::onDraw(const Render& render, const _agent& agent) const {
    
     sf::Color energy = sf::Color::Green;
-    if (agent.isAtEnergyChargedLevel()) {
-        energy = sf::Color::Blue;
-    } else if (agent.isAtEnergyCriticalLevel()) {
-        energy = sf::Color::Yellow;
-    } else if (agent.isAtEnergyDeadLevel()) {
-        energy = sf::Color::Red;
-    }
+    //[energia neutralizada] cor por nível de energia desativada
+    // if (agent.isAtEnergyChargedLevel()) {
+    //     energy = sf::Color::Blue;
+    // } else if (agent.isAtEnergyCriticalLevel()) {
+    //     energy = sf::Color::Yellow;
+    // } else if (agent.isAtEnergyDeadLevel()) {
+    //     energy = sf::Color::Red;
+    // }
 
 
     sf::Vector2f position(

@@ -28,7 +28,7 @@ public:
         
         token.listConstAgents([&count](const _agent& agent){
                                     
-            if(agent.isAtEnergyCriticalLevel()) count++;
+            //[energia neutralizada] if(agent.isAtEnergyCriticalLevel()) count++;
             
             return false;
             

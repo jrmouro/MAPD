@@ -180,7 +180,7 @@ bool _selectBackwardTaskToAgentAlgorithm::solve(
 
                                     });
 
-                                    ret = agent.isAbleToFulfillTaskPath(token.getMap(), selectedTask, backwardTaskPath);
+                                    ret = true; //[energia neutralizada] (era: agent.isAbleToFulfillTaskPath(...backwardTaskPath))
 
                                     if (ret) {
 
@@ -246,7 +246,7 @@ bool _selectBackwardTaskToAgentAlgorithm::solve(
     
     if(aux){
         
-        aux = agent.isAbleToFulfillTaskPath(token.getMap(), auxTask, auxPath);
+        //[energia neutralizada] aux = agent.isAbleToFulfillTaskPath(token.getMap(), auxTask, auxPath);
 
         if (aux) {
             

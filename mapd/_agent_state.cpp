@@ -42,13 +42,14 @@ void _agent_state::onAfterStepping(_token& token, _agent& agent) const {}
 void _agent_state::onDraw(const Render& render, const _agent& agent) const {
 
     sf::Color energy = sf::Color::Green;
-    if (agent.isAtEnergyChargedLevel()) {
-        energy = sf::Color::Blue;
-    } else if (agent.isAtEnergyCriticalLevel()) {
-        energy = sf::Color::Yellow;
-    } else if (agent.isAtEnergyDeadLevel()) {
-        energy = sf::Color::Red;
-    }
+    //[energia neutralizada] cor por nível de energia desativada
+    // if (agent.isAtEnergyChargedLevel()) {
+    //     energy = sf::Color::Blue;
+    // } else if (agent.isAtEnergyCriticalLevel()) {
+    //     energy = sf::Color::Yellow;
+    // } else if (agent.isAtEnergyDeadLevel()) {
+    //     energy = sf::Color::Red;
+    // }
 
 
     sf::Vector2f position(
@@ -76,9 +77,10 @@ void _agent_state::onDraw(const Render& render, const _agent& agent) const {
     
     auto energy_color = sf::Color::White;
     
-    if(agent.isAtEnergyCriticalLevel()){
-        energy_color = sf::Color::Red;
-    }
+    //[energia neutralizada]
+    // if(agent.isAtEnergyCriticalLevel()){
+    //     energy_color = sf::Color::Red;
+    // }
     
     Text energyAgent(
             std::to_string(agent.getEnergyCurrentLevel()),

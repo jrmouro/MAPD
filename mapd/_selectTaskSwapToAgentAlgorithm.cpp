@@ -67,7 +67,7 @@ bool _selectTaskSwapToAgentAlgorithm::solve(
         
         if(otherAgentId < 0){  
                         
-            if(agent.isAtEnergyCriticalLevel()){
+            if(false){ //[energia neutralizada: agente nunca crítico] (era: agent.isAtEnergyCriticalLevel())
                 
                 flag = chargingTaskToAgentAlgorithm.solve(token, agent, task, taskPath, pickupSite, deliverySite);
                 
@@ -103,7 +103,7 @@ bool _selectTaskSwapToAgentAlgorithm::solve(
             
             cloneToken->unassignTaskSwap(task.id(), otherAgentId);
             
-            if(swapAgent->isAtEnergyCriticalLevel()){
+            if(false){ //[energia neutralizada] (era: swapAgent->isAtEnergyCriticalLevel())
                 
                 flag = chargingTaskToAgentAlgorithm.solve(*cloneToken, *swapAgent, task, taskPath, pickupSite, deliverySite);
                 
@@ -147,7 +147,7 @@ bool _selectTaskSwapToAgentAlgorithm::solve(
                         _site otherEndpoint;
                         _stepPath endpointPath(selectedPath);
                         
-                        if(otherAgent->isAtEnergyCriticalLevel()){
+                        if(false){ //[energia neutralizada] (era: otherAgent->isAtEnergyCriticalLevel())
                             
                             flag = selectChargingEndpointToAgentAlgorithm.solve(*cloneToken, *otherAgent, otherEndpoint, endpointPath, selectInfo);
                             

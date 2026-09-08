@@ -1,5 +1,4 @@
 #include "_closerEndpointIndexerAlgorithm.h"
-#include "_ga_token.h"
 
 _endpointIndexerAlgorithm* _closerEndpointIndexerAlgorithm::getInstance() const {
     return new _closerEndpointIndexerAlgorithm();

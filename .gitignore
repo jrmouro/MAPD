@@ -1,0 +1,26 @@
+# Build artifacts (NetBeans / make)
+build/
+dist/
+nbproject/private/
+*.o
+*.o.d
+*.d
+
+# Profiling
+callgrind.out.*
+*.prof
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor/OS temporaries
+*.csv#
+*~
+*.swp
+.DS_Store
+
+# Large regenerable outputs (uncomment if results should not be tracked)
+# results/
+
+# Compiled executable
+mapd/mapd

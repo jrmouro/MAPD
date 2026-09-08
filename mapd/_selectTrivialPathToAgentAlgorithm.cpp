@@ -25,7 +25,7 @@ bool _selectTrivialPathToAgentAlgorithm::solve(
 
         trivialPathAlgorithm.solve(agent.currentSite(), trivialPath);
         
-        bool flag = agent.isAbleToFulfillTrivialPath(token.getMap(), trivialPath);
+        bool flag = true; //[energia neutralizada] (era: agent.isAbleToFulfillTrivialPath(token.getMap(), trivialPath))
         
         if(flag){
             
